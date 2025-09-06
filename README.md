@@ -1,0 +1,2 @@
+# chaty
+ai chat client
